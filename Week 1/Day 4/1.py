@@ -85,8 +85,105 @@
 
 
 
-student = {
-    "name": "Huzefa",
-    "age": 20,
-    "city": "Pune"
-}
+# student = {
+#     "name": "Huzefa",
+#     "age": 20,
+#     "city": "Pune"
+# }
+# for i, (key, value) in enumerate(student.items(), start=1):
+#     print(i, key, value)
+
+
+
+# tickets = {
+#     101: "Open",
+#     102: "Closed",
+#     103: "Open",
+#     104: "Pending"
+# }
+# print("Total Tickets:", len(tickets))
+# for i , (key , value) in enumerate(tickets.items() , start=1):
+#     print(i , key , value )
+
+
+# for i in range(1 , 11):
+#     if i<5:
+#         print(i)
+#     else:
+#         break
+
+
+# for i in range(1 , 6):
+#     if i == 3:
+#         continue
+#     print(i)
+
+
+
+
+# Topic: Counter
+
+# numbers = [10, 20, 30, 40, 50]
+# counter = c = 0
+# for i in numbers:
+#     c = c + 1
+# print(c)
+
+
+# Topic: Accumulation
+# numbers = [10, 20, 30, 40]
+# total = 0
+# for i in numbers:
+#     total= total+i
+
+# print(total)
+
+
+
+# Topic: Counter + continue
+# numbers = [1, 2, 3, 4, 5, 6]
+# count = 0
+# for i in numbers:
+#     if i%2!=0:
+        
+#         count = count +1
+#     else:
+#         continue
+        
+# print(count)
+
+# Topic: Accumulation + continue
+# numbers = [10, -5, 20, -2, 30]
+# total = 0
+# for i in numbers:
+#     if i > 0:
+#         total = total +i
+#     else:
+#         continue
+
+# print(total)
+
+
+
+
+
+# Topic: break + Counter
+# numbers = [2, 4, 6, 7, 8, 10]
+# count = 0
+# for i in numbers:
+#     if i%2==0:
+#         count=count+1
+#     else:
+#         break
+# print(count)
+
+
+# Topic: Accumulation + break
+numbers = [10, 20, 30, -5, 40, 50]
+total=0
+for i in numbers:
+    if i<0:
+        total = total+i
+    else:
+        break
+print(total)
