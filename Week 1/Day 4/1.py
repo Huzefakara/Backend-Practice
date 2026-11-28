@@ -71,7 +71,22 @@
 #     print(i)
 
 
-fruits = ["apple", "banana", "mango"]
+# fruits = ["apple", "banana", "mango"]
 
-for i , fruit in enumerate(fruits , start=1):
-    print(i , fruit)
+# for i , fruit in enumerate(fruits , start=1):
+#     print(i , fruit)
+
+
+# subjects = ["Math", "Science", "English", "History"]
+# print("Total Subjects:" , len(subjects))
+# for i , sub in enumerate(subjects , start=1):
+    
+#     print(i , sub)
+
+
+
+student = {
+    "name": "Huzefa",
+    "age": 20,
+    "city": "Pune"
+}
