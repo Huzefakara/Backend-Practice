@@ -161,6 +161,66 @@
 # Reply with only your code.
 
 
-def tag_maker(name , price , currency_symbol="$" , suffix=""): 
-    return currency_symbol,price , suffix , name
-print(tag_maker("chair" , 345 ," -"))
+# def tag_maker(name , price , currency_symbol="$" , suffix=""): 
+#     return currency_symbol,price , suffix , name
+# print(tag_maker("chair" , 345 ," -"))
+
+
+
+
+# ------------------------------------------------------------
+# Topic: Local Variables, Basic Scope, and Reusable Functions
+# Write a function that calculates the average of two numbers using a local variable inside the function, and returns that average.
+
+# Call the function with two numbers, store the returned average in a variable outside the function, and print it.
+
+# Reply with only your code.
+
+
+# def avg (num1 , num2):
+#     final_avg= (num1+num2)/2
+#     return final_avg
+# outside_avg=avg(34,54)
+
+# print(outside_avg)
+
+
+
+# ------------------------------------------------------------
+# Topic: Local Variables, Basic Scope, and Reusable Functions
+# Write two reusable functions:
+# 1. One function that calculates the total cost of items given a unit price and quantity (with a default quantity of 1), storing the result in a local variable and returning it.
+# 2. A second function that applies a flat discount to an amount using a local variable and returns the reduced amount.
+
+# Call both functions in sequence so the output of the first feeds into the second, store the final result in a variable outside the functions, and print it.
+
+# Reply with only your code.
+
+
+# def total_cost(unit , quan=1):
+#     sum = unit*quan
+#     return sum
+
+# def disc(amount , percentage):
+#     final_amount = amount-amount*(percentage/100)
+#     return final_amount
+
+# price = total_cost(50 , 2)
+# final_price= disc(price , 10)
+# print(final_price)
+
+
+
+# ------------------------------------------------------------
+# Topic: Local Variables, Basic Scope, and Reusable Functions
+# Write three small, reusable functions:
+# 1. One that calculates a line subtotal from a unit price and quantity (default quantity 1).
+# 2. One that calculates tax on a given amount using a default tax rate (for example, 0.18 for 18%).
+# 3. One that combines a base amount and a tax amount into a final total.
+
+# Use these functions for two different orders—passing keyword arguments for at least one call—and print the combined total of both orders.
+
+# Reply with only your code.
+
+
+
