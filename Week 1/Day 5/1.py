@@ -221,6 +221,45 @@
 # Use these functions for two different orders—passing keyword arguments for at least one call—and print the combined total of both orders.
 
 # Reply with only your code.
+# def subtotal(unit_price , quantity=1):
+#     final_subtotal=unit_price*quantity
+#     return final_subtotal
+
+# def tax(total , rate=0.14):
+#     tax_rate = total*rate
+#     return tax_rate
+
+# def final_total(subtotal , tax):
+#     price = subtotal + tax
+#     return price
+
+# subtotal_price = subtotal(quantity=2 , unit_price=500)
+# subtotal_price2 = subtotal(quantity=3 , unit_price=5300)
+# tax_price = tax(subtotal_price)
+# tax_price2 = tax(subtotal_price2 , rate=0.16)
+
+# final_price1 = final_total(subtotal_price , tax_price)
+# final_price2 = final_total(subtotal_price2 , tax_price2)
+
+# print(final_price1 + final_price2)
 
 
 
+# ------------------------------------------------------------
+# Topic: Reading Errors, Print Debugging, and Simple assert Tests
+# Write a function that calculates the average of a non-empty list of numbers and returns it.
+# Then write at least two simple assert statements checking expected return values on sample lists.
+
+# Reply with only your code.
+
+def avg():
+    num=[1,2 ,3 ,4, 5]
+    total = 0
+    assert num != 0 , "Enter a number bigger then 0"
+    assert num == int , "Enter a whole number plss"
+
+    for i in num:
+        total = total+i
+        return total/len(num)
+    print(total)
+avg()
